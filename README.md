@@ -1,21 +1,19 @@
-﻿# Yale Morrow
+﻿# Hey, I'm Yale 👋
 
-**Business & Computer Science** · Systems Engineering, Quantitative Tooling, and Self-Hosted Infrastructure
-
-I build lean, deterministic, security-first software at the intersection of **financial operations**, **personal analytics**, and **private cloud infrastructure**—preferring minimal dependencies, strict resource budgets, and verifiable outcomes.
+I'm a **Finance major** who really enjoys **computer science and programming**—mostly building tools for myself around markets, fitness, and self-hosting.
 
 ---
 
-### Featured Systems
+### Things I've Built
 
-- **[ym-console](https://github.com/yale-morrow/ym-console)** — Self-hosted standard-library Python & SQLite operations console (`< 30 MB` RSS) combining simulated cash-only trading, after-fee strategy backtesting, SEC EDGAR/news ingestion, biometric & workout analytics, multi-device Windows telemetry, and Gemini AI integration.
-- **[cleardns-pro](https://github.com/yale-morrow/cleardns-pro)** — Private, self-hosted DNS-over-HTTPS (DoH) resolver and iOS profile manager built with FastAPI, SQLite, Docker, and Caddy, with per-device token auth and zero-history defaults.
-- **[fit-dash](https://github.com/yale-morrow/fit-dash)** — Full-stack fitness, strength, and WHOOP recovery analytics dashboard built with Next.js, TypeScript, Drizzle ORM, and Cloudflare Workers.
+- **[ym-console](https://github.com/yale-morrow/ym-console)** — My personal all-in-one dashboard & paper-trading sandbox in pure Python and SQLite. Tracks simulated SPY/ETF strategies, SEC filings & market news, workouts/WHOOP recovery, and live PC/laptop stats—all running on a tiny VPS.
+- **[cleardns-pro](https://github.com/yale-morrow/cleardns-pro)** — A private DNS-over-HTTPS (DoH) server and iPhone profile manager I built with FastAPI, SQLite, Docker, and Caddy.
+- **[fit-dash](https://github.com/yale-morrow/fit-dash)** — A Next.js + TypeScript + Drizzle dashboard for tracking workouts, strength, and WHOOP recovery.
 
 ---
 
-### Engineering Focus
+### What I Like Working With
 
-- **Languages & Runtimes:** Python (stdlib & FastAPI), TypeScript / JavaScript, SQL (SQLite, Drizzle), PowerShell, Bash
-- **Infrastructure & Security:** Linux (`systemd` sandboxing, `ufw`), Docker, Caddy, Tailscale, HMAC session auth, automated hot backups
-- **Product & Strategy:** Quantitative risk controls, after-cost simulation, executive dashboards, and AI-assisted operational workflows
+- **Code:** Python, TypeScript / JavaScript, SQL (SQLite), PowerShell, Bash
+- **Setup:** Linux (`systemd`, `ufw`), Docker, Caddy, Tailscale
+- **Interests:** Finance & market mechanics, clean UIs, self-hosting, and practical AI tools
