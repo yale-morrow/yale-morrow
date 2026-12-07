@@ -1,10 +1,4 @@
-﻿# Hey, I'm Yale 👋
-
-I'm a **Finance major** who really enjoys **computer science and programming**—mostly building tools for myself around markets, fitness, and self-hosting.
-
----
-
-### Things I've Built
+﻿### Things I've Built
 
 - **[ym-console](https://github.com/yale-morrow/ym-console)** — My personal all-in-one dashboard & paper-trading sandbox in pure Python and SQLite. Tracks simulated SPY/ETF strategies, SEC filings & market news, workouts/WHOOP recovery, and live PC/laptop stats—all running on a tiny VPS.
 - **[cleardns-pro](https://github.com/yale-morrow/cleardns-pro)** — A private DNS-over-HTTPS (DoH) server and iPhone profile manager I built with FastAPI, SQLite, Docker, and Caddy.
